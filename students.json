@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "name": "PEACOCK",
+    "nis": "12345",
+    "class": "10A",
+    "major": "AK"
+  },
+  {
+    "id": "2",
+    "name": "AHAB",
+    "nis": "12346",
+    "class": "10B",
+    "major": "DKV"
+  },
+  {
+    "id": "3",
+    "name": "MOBY DICK",
+    "nis": "12347",
+    "class": "10A",
+    "major": "RPL"
+  },
+  {
+    "id": "4",
+    "name": "QUEEQUEG",
+    "nis": "12348",
+    "class": "10B",
+    "major": "AK"
+  },
+  {
+    "id": "5",
+    "name": "STUBB",
+    "nis": "12349",
+    "class": "10A",
+    "major": ""
+  },
+  {
+    "id": "6",
+    "name": "FLASK",
+    "nis": "12350",
+    "class": "10B",
+    "major": "DKV"
+  },
+  {
+    "id": "7",
+    "name": "FAT BOY",
+    "nis": "12351",
+    "class": "10A",
+    "major": "RPL"
+  },
+  {
+    "id": "8",
+    "name": "DAGGO",
+    "nis": "12352",
+    "class": "10B",
+    "major": "AK"
+  }
+]
